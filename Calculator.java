@@ -14,7 +14,7 @@ System.out.println("4. Division");
 
 
 System.out.print("Choose an operation (1-4): ");
-int choice = sc.nextInt();
+int choice = sc.nexInt()
 
 
 System.out.print("Enter first number: ");
